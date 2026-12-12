@@ -41,6 +41,10 @@ let editingItem = null;
 
 render();
 
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+}
+
 addButton.addEventListener("click", () => {
     openForm(null);
 });
