@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"
+    <title>Lists</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Lists</h1>
+    <div class="toolbar">
+        <button id="add-button" class="primary">Add item</button>
+        <button id="spin-button">Spin</button>
+    </div>
+    <p id="spin-result"></p>
+    <button id="spin-made-it" hidden>Made it</button>
+
+    <form id="add-form" hidden>
+        <h2 id="form-title">Add item</h2>
+        <label>
+            Name
+            <input name="title" required>
+        </label>
+        <label>
+            Tags (separate with commas)
+            <input name="tags">
+        </label>
+        <label>
+            Key ingredients (separate with commas)
+            <input name="ingredients">
+        </label>
+        <label>
+            Last made
+            <input name="lastMade" type="date">
+        </label>
+        <div class="toolbar">
+            <button type="submit" class="primary">Save</button>
+            <button type="button" id="cancel-button">Cancel</button>
+            <button type="button" id="delete-button" class="danger" hidden>Delete</button>
+        </div>
+    </form>
+
+    <label>
+        Sort
+        <select id="sort-select">
+            <option value="added">Order added</option>
+            <option value="rotation">Longest since made</option>
+        </select>
+    </label>
+
+    <main id="app"></main>
+
+    <footer class="toolbar">
+        <button id="export-button">Export backup</button>
+        <button id="import-button">Import backup</button>
+        <input type="file" id="import-input" accept=".json,application/json" hidden>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

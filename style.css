@@ -1,0 +1,141 @@
+:root {
+    --bg: #f7f6f3;
+    --surface: #ffffff;
+    --text: #1f1f1f;
+    --muted: #6b6b6b;
+    --border: #e2e0db;
+    --accent: #2f6f5e;
+    --danger: #b3261e;
+    --radius: 10px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0 auto;
+    max-width: 600 px;
+    padding: 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+h1 {
+    font-size: 1.6rem;
+    margin: 8px 0 16px;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin: 0 0 12px;
+}
+
+button {
+    font: inherit;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+}
+
+button.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white;
+}
+
+button.danger {
+    color: var(--danger);
+    border-color: var(--danger);
+}
+
+input,
+select {
+    font: inherit;
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    margin-top: 4px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.toolbar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.toolbar button {
+    flex: 1;
+}
+
+#spin-result {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+#spin-result:empty {
+    display: none;
+}
+
+form {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-info span {
+    font-weight: 600;
+}
+
+.item-info small {
+    color: var(--muted);
+}
+
+footer {
+    margin-top: 24px;
+}
