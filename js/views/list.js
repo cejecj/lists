@@ -15,7 +15,15 @@ export function renderList(board, items, container, handlers) {
         const info = document.createElement("div");
         info.className = "item-info";
 
-        const title = document.createElement("span");
+        let title;
+        if (item.link && isWebLink(item.link)) {
+            title = document.createElement("a");
+            title.href = item.link;
+            title.target = "_blank";
+            title.rel = "noopener";
+        } else {
+            title = document.createElement("span");
+        }
         title.textContent = item.title;
 
         const meta = document.createElement("small");
@@ -54,4 +62,8 @@ function lastMadeLabel(item) {
         return "Made yesterday";
     }
     return `Made ${days} days ago`;
+}
+
+function isWebLink(text) {
+    return text.startsWith("https://") || text.startsWith("http://");
 }

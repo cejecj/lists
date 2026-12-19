@@ -141,7 +141,8 @@ form.addEventListener("submit", (event) => {
         title: title,
         tags: parseList(form.elements.tags.value),
         ingredients: parseList(form.elements.ingredients.value),
-        lastMade: form.elements.lastMade.value || null
+        lastMade: form.elements.lastMade.value || null,
+        link: form.elements.link.value.trim() || null
     };
 
     if (editingItem === null) {
@@ -183,6 +184,7 @@ function openForm(item) {
         form.elements.tags.value = (item.tags || []).join(", ");
         form.elements.ingredients.value = (item.ingredients || []).join(", ");
         form.elements.lastMade.value = item.lastMade || "";
+        form.elements.link.value = item.link || "";
         deleteButton.hidden = false;
     }
     form.hidden = false;

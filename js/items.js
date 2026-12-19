@@ -30,6 +30,7 @@ export function updateItem(item, changes) {
     item.tags = changes.tags;
     item.ingredients = changes.ingredients;
     item.lastMade = changes.lastMade;
+    item.link = changes.link;
     return item;
 }
 

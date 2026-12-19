@@ -128,8 +128,13 @@ li {
     flex-direction: column;
 }
 
-.item-info span {
+.item-info span,
+.item-info a {
     font-weight: 600;
+}
+
+.item-info a {
+    color: var(--accent);
 }
 
 .item-info small {
